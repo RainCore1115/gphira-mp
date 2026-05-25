@@ -1,0 +1,8 @@
+{
+  "name": "example_plugin",
+  "version": "1.0.0",
+  "description": "示例插件：监听所有事件并打印日志",
+  "executable": "run.bat",
+  "args": [],
+  "auto_start": true
+}
